@@ -4,7 +4,7 @@ This GitHub account is mostly old forks and quiet air — my real daily work liv
 
 Here's what the actual graph looks like over on Gitea *(yes, built with heavy AI-agent acceleration — under written engineering standards, zero-warning builds, and human-only merges)*:
 
-![Self-hosted Gitea activity: 18,485 contributions in the last 12 months](./gitea-activity.png)
+![Self-hosted Gitea activity: over 19000 contributions in the last 12 months](./gitea-activity.png)
 
 ---
 
