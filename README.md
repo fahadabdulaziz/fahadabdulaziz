@@ -1,16 +1,13 @@
-## Hi there 👋
+### Looking for green squares? Wrong building. 😄
 
-<!--
-**fahadabdulaziz/fahadabdulaziz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This GitHub account is mostly old forks and quiet air — my real daily work lives on **Azure DevOps** (enterprise) and my **self-hosted Gitea** instance (~500 CI pipelines across .NET, TypeScript/React, PostgreSQL, and AI tooling).
 
-Here are some ideas to get you started:
+Here's what the actual graph looks like over on Gitea *(yes, built with heavy AI-agent acceleration — under written engineering standards, zero-warning builds, and human-only merges)*:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Self-hosted Gitea activity: 18,485 contributions in the last 12 months](./gitea-activity.png)
+
+---
+
+- **Portfolio, live systems & architecture case studies:** [meetfahad.com](https://meetfahad.com)
+- **LinkedIn:** [linkedin.com/in/fahadalshaya](https://www.linkedin.com/in/fahadalshaya/)
+- **Focus:** Distributed systems · Governed AI agents · Identity & security · Production infrastructure
